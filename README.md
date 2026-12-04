@@ -53,6 +53,28 @@
 
 ---
 
+## 下载（推荐）
+
+不想 clone 整个仓库的话，直接下 Release 附件：
+
+**<https://github.com/VeronicaDavichi/100bcards-android-archived/releases/tag/v1.9-offline>**
+
+| 附件 | 大小 | 说明 |
+|---|---:|---|
+| `100bcards-offline-v1.9.apk` | 21,492,780 B | 安卓离线版，装进手机即可 |
+| `site.html` | 7,356,239 B | 原站首页快照，浏览器里跑 |
+
+校验：
+
+```
+sha256  100bcards-offline-v1.9.apk
+        da0f1c1bb271112f22724b2ac784392ab9028c0a11a317674f3a720a983336a3
+sha256  site.html
+        8a432ece636ed0525762ca1ce278c4b182561c1e4b5cd0c509a5e9d619a618d1
+```
+
+---
+
 ## 直接玩
 
 ### 方式一：装 APK
